@@ -1,0 +1,2 @@
+You have 1 background task(s) currently running:
+[{"taskId":"3e5010cc-9277-464b-b782-2893ed97ab30/task-89","toolName":"run_command","toolSummary":"Restart INVICTUS local web server","description":"Set-Location \"C:\\Users\\Sayan Dutta\\.gemini\\antigravity\\scratch\\invictus-portal\"; node server.js","startTime":"2026-12-18T15:42:19Z","logUri":"file:///C:/Users/Sayan%20Dutta/.gemini/antigravity/brain/3e5010cc-9277-464b-b782-2893ed97ab30/.system_generated/tasks/task-89.log","isDaemon":true}]

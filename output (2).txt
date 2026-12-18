@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+
+PASS: Static structure, script syntax, and INVICTUS content assertions passed.
+PASS: Local HTTP server routing, MIME types, and security checks passed.
+ALL VERIFICATION CHECKS PASSED.
+FullName                                                                                 
+--------                                                                                 
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\index.html              
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\package.json            
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\server.js               
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\assets\favicon.svg      
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\assets\invictus-logo.jpg
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\scripts\animations.js   
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\scripts\data.js         
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\scripts\main.js         
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\scripts\navigation.js   
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\scripts\portals.js      
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\styles\animations.css   
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\styles\base.css         
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\styles\components.css   
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\styles\layout.css       
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\styles\variables.css    
+C:\Users\Sayan Dutta\.gemini\antigravity\scratch\invictus-portal\tests\verify.mjs        
+
+
